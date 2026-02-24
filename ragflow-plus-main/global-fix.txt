@@ -1,0 +1,13 @@
+/* 确保页面可以滚动 */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-y: auto; /* 允许垂直滚动 */
+  overflow-x: hidden; /* 隐藏水平滚动 */
+  height: auto;
+  min-height: 100vh;
+}
+ 
+#root {
+  min-height: 100vh;
+}
